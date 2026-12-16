@@ -20,3 +20,11 @@ Formato: `- AAAA-MM-DD HH:MM · fato|aprendizado|glossário|armadilha · texto`
 - Guia no ar (PT/EN/ES 200), pronto-para-revisar PRONTO, revisor PT 8 (aprovado, 2 defeitos corrigidos), EN 9, ES 9.
 - 4 shorts aprovados no crítico (8.0/7.7/8.0/7.7) e na produção r7ex (fila lives11).
 - continua: fim-emprego-portal (msg 4055), fim-emprego-metricool (msg 4056); guia-videos explicativo+promocional (msg 4054).
+
+## 16/12/2026 ~09:40 — "tenta novamente" do Nei
+- Portal FEITO pelo continua (portal f5d2446 "adiciona fim-emprego").
+- 4 shorts estavam `parado`: print com âncora (#comecar/#importantes) sai vazio no headless. Prints trocados (guia/ na parte 6, inema.club na 7) e `producao.py --retomar` nos 4 (estado montar). Avatar e imagens já prontos.
+- Metricool: continua fim-emprego-metricool (msg 4056) espera os 4 em na_fila.
+
+## 16/12/2026 — fotos de pessoas trocadas (pedido do Nei)
+- "Modelos" = as pessoas das fotos; "lista de pessoas" = os 10 retratos de 13/12 (`~/projetos/wifi/figuras-humanas`, regra V20). Refeitas: quem-escritorio, quem-profissao, quem-jovem, q-sentido, q-chance, com `ferramentas/gerar-foto.sh <nome> "<cena>" pessoa`.
