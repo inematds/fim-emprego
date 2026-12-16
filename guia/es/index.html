@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fin del empleo — ¿se equivoca el Foro Económico Mundial?</title>
+<meta name="description" content="El Foro prevé +89 millones de empleos para 2032, pero solo consultó a grandes empresas. Descubre qué deja fuera esa cifra y arma tu plan para tener ingresos y encontrar un propósito.">
+<meta property="og:title" content="El fin del empleo: ¿se equivoca el Foro Económico Mundial?">
+<meta property="og:description" content="Seis puntos ciegos de la previsión de +89 millones de empleos y tu Plan de Continuidad de Vida. Gratis en inema.club.">
+<meta property="og:image" content="https://inematds.github.io/fim-emprego/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/fim-emprego/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/fim-emprego/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/fim-emprego/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
+
+/* só as cenas deste guia */
+.cn-linha{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:14px 0}
+.cn-ano{border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+.cn-ano b{display:block;font-family:Sora,sans-serif;font-size:1.25rem;color:var(--amb)}
+.cn-ano span{font-size:.8rem;color:var(--mut)}
+.cn-ano.futuro{border-style:dashed;border-color:var(--amb)}
+.cn-nota{font-size:.86rem;color:var(--mut);margin:8px 0 0}
+.cn-filtro{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;margin:14px 0}
+.cn-emp{border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;font-size:1.6rem}
+.cn-emp b{display:block;font-size:.95rem}.cn-emp span{display:block;font-size:.8rem;color:var(--mut)}
+.cn-emp.grande.on{border-color:#22c55e}.cn-emp.pequena.on{border-color:#ef4444;opacity:.55}
+.cn-porta{border:2px solid var(--amb);border-radius:10px;padding:8px 10px;font-size:.78rem;text-align:center}
+.cn-barras{display:grid;gap:10px;margin:14px 0}
+.cn-b{display:grid;grid-template-columns:9.5em 1fr 3em;gap:8px;align-items:center;font-size:.82rem}
+.cn-b i{display:block;height:14px;border-radius:7px;background:var(--amb);width:0;transition:width .8s}
+.cn-b.on i{width:var(--w);min-width:4px}.cn-b b{text-align:right}
+.cn-cadeia{list-style:none;margin:14px 0;padding:0;display:grid;gap:6px;counter-reset:c}
+.cn-cadeia li{border-left:3px solid var(--amb);padding:6px 10px;font-size:.88rem;background:rgba(226,162,59,.06);border-radius:0 8px 8px 0}
+.cn-cadeia li.fim{border-color:#ef4444}
+.cn-evo p{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;margin:8px 0;font-size:.85rem;align-items:center}
+.cn-evo span{border:1px solid var(--line);border-radius:8px;padding:6px 8px}.cn-evo span:last-child{border-color:var(--amb)}
+.cn-evo b{color:var(--amb)}
+.cn-col{display:flex;align-items:flex-end;gap:8px;height:150px;margin:14px 0 4px}
+.cn-col div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:.75rem}
+.cn-col i{display:block;width:100%;background:var(--amb);border-radius:6px 6px 0 0;height:0;transition:height .6s}
+.cn-col div.on i{height:var(--h)}
+.cn-col b{font-size:.85rem}.cn-col span{color:var(--mut)}
+@media (max-width:520px){.cn-linha{grid-template-columns:repeat(2,1fr)}.cn-b{grid-template-columns:7em 1fr 2.5em}}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">⏳ Fin del empleo</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Secciones"><a href="#jeitos">6 puntos ciegos</a><a href="#importantes">Preguntas</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a></nav>
+  <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="nm">EL FIN DEL EMPLEO</span> <span class="esp">¿Se equivoca el Foro Económico Mundial?</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">El Foro prevé más empleo.</span> <span class="l">Solo oyó a las grandes.</span> <span class="l">Tu plan va primero.</span></span>
+</h1>
+<p class="lead">El Foro Económico Mundial prevé 89 millones de empleos más para 2032. Consultó a 1.568 empresas grandes que ya existen. Dejó fuera a las pequeñas que nacen con IA y crecen casi sin contratar. Aquí ves qué pasa por alto esa cifra y armas tu plan para generar ingresos y encontrar un propósito.</p>
+</div>
+<figure class="f2"><img alt="Banner de El fin del empleo: el Foro prevé 89 millones de empleos más y solo consultó a las empresas de siempre" height="788" src="../assets/banner-es.jpg" width="1400"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="#comecar">Copiar la instrucción y empezar</a>
+<a class="btn ghost" href="#jeitos">Ver los 6 puntos ciegos</a>
+</div>
+<ul class="fatos">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Gratis. Solo tienes que leer y pegar una instrucción en tu IA.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Cifras verificadas en el informe oficial del Foro, de 345 páginas.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Los hechos, las opiniones y las simulaciones aparecen por separado, cada uno con su fuente.</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt="Casco de obra rojo y guantes sobre una mesa de trabajo, con robots industriales trabajando al fondo" height="733" src="../assets/hero.jpg" width="1100"/></figure>
+</div></header>
+
+<main>
+
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">En una frase</p>
+<p class="frase"><strong>Quieres saber si tu trabajo seguirá existiendo y qué hacer antes de que cambie.</strong> En este análisis gratuito, Nei Maldaner, que escribe sobre el fin del empleo desde hace más de diez años, reúne lo siguiente:</p>
+<ul class="tres-j">
+<li>los 6 puntos ciegos de la previsión del Foro Económico Mundial y qué es un hecho y qué es una opinión;</li>
+<li>lo que dicen quienes desarrollan la IA, con un enlace para cada cita;</li>
+<li>los cálculos de INEMA en un simulador que puedes consultar y tu Plan de Continuidad de la Vida (PCV) para armar con la IA.</li>
+</ul>
+<p class="mut">Aquí verás dos términos con frecuencia: un <strong>agente</strong> es una IA que puede conversar y hacer tareas por su cuenta (atiende a clientes, prepara hojas de cálculo, publica). La escala <strong>AL1 a AL5</strong> mide cuánto trabajo ya se hace sin intervención humana. En AL1 haces todo. En AL5, las tareas rutinarias se hacen solas y las personas solo toman decisiones y resuelven excepciones. Los cálculos de INEMA sirven para probar planes mediante simulaciones, sin predecir el futuro. El saldo positivo que proyecta el Foro es posible. El análisis muestra qué aspectos quedan fuera de su previsión.</p>
+<h2 style="margin-top:44px">Lo que dijo el Foro Económico Mundial</h2>
+<p class="sub">En diciembre de 2026, el Foro publicó el Future of Jobs Report 2027. Prevé que hasta 2032 se crearán 217 millones de empleos y se eliminarán 128 millones, con un saldo de 89 millones más. Si solo se toma en cuenta la inteligencia artificial, el saldo queda cerca de cero: 19 millones de empleos creados y 18 millones eliminados. El propio informe advierte que sus datos cubren cerca del 48% del empleo mundial. Por eso, el resultado solo se aplica a la parte que estudió.</p>
+
+<p class="analogia"><b>Como en el día a día:</b> es como si en 2010 hubieras preguntado solo a las cooperativas de taxis por el futuro del sector. En ese momento, todavía no podían imaginar la aplicación que iba a aparecer.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+<p class="kicker">Para quién</p>
+<h2>Es para ti si…</h2>
+<div class="publicos">
+<article class="pub"><img alt="Mujer en una oficina que mira cómo los agentes de IA trabajan solos en la pantalla" class="quem-img" height="507" loading="lazy" src="../assets/quem-escritorio.jpg" width="760"/>
+<h3>Trabajas en una oficina</h3>
+<p>Atención al cliente, finanzas, marketing o administración. Ya ves que la IA se encarga de algunas de tus tareas y quieres saber qué parte de tu semana laboral sigue dependiendo solo de ti.</p>
+<p class="usa">Usa: los puntos ciegos y el PCV</p></article>
+<article class="pub"><img alt="Médico con bata junto a un brazo robótico de precisión" class="quem-img" height="507" loading="lazy" src="../assets/quem-profissao.jpg" width="760"/>
+<h3>Dedicaste años a tu profesión</h3>
+<p>Te tomó años convertirte en médico, abogado, programador o contador. Tu trabajo es parte de quien eres. ¿Qué haces cuando una máquina puede hacer lo que te tomó veinte años aprender?</p>
+<p class="usa">Usa: quién tiene oportunidades y el sentido de la vida</p></article>
+<article class="pub"><img alt="Joven con un currículum en la mano frente a una puerta de vidrio cerrada" class="quem-img" height="507" loading="lazy" src="../assets/quem-jovem.jpg" width="760"/>
+<h3>Buscas tu primer empleo</h3>
+<p>Los puestos para quienes recién empiezan son los primeros en desaparecer. Según Stanford, el empleo entre jóvenes de 22 a 25 años en los puestos más expuestos a la IA quedó cerca de un 19% por debajo de lo esperado.</p>
+<p class="usa">Usa: el empleo que nunca se creará y el PCV</p></article>
+</div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="Banner con los seis temas: puntos ciegos, voces de la IA, cálculos a la vista, quién tiene oportunidades, sentido de la vida y tu plan" height="788" loading="lazy" src="../assets/banner-grade-es.jpg" width="1400"/></figure>
+<hr class="risco"/>
+<p class="kicker">Cómo funciona</p>
+<h2>Del informe a tu plan en 4 pasos</h2>
+<p class="sub">Lees, revisas y respondes preguntas. La IA arma el plan contigo.</p>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>Identificas los puntos ciegos del informe</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Lees los 6 puntos ciegos que aparecen abajo. Cada uno explica qué midió el Foro, qué quedó fuera y a qué señal prestar atención.</p></div>
+<p class="porque"><span>Por qué</span> Una proyección solo sirve si sabes para quién se hizo. Esta se basó en lo que dijeron grandes empresas del sector formal.</p>
+</article>
+<article class="passo">
+<header><span class="n">2</span><h3>Revisas los cálculos</h3></header>
+<div class="quem"><span class="tag prog">El programa</span><p>El simulador del kit rehace cada tabla y muestra cómo salen los números, desde los 490 puestos que nunca se crean hasta el costo del robot por hora. Usarlo es opcional. Las tablas ya están en esta página.</p></div>
+<p class="porque"><span>Por qué</span> Una simulación por sí sola no demuestra nada. Con los cálculos a la vista, puedes cambiar los números y ver si la conclusión se sostiene.</p>
+</article>
+<article class="passo">
+<header><span class="n">3</span><h3>La IA arma tu plan contigo</h3></header>
+<div class="quem"><span class="tag ia">La IA</span><p>Pegas la instrucción en tu IA. Te hace una pregunta a la vez. Te pregunta de dónde vienen tus ingresos, cuánto de tu semana ocupan las tareas que ya puede hacer un agente de IA y cuáles solo puedes hacer tú.</p></div>
+<div class="quem"><span class="tag">Tú</span><p>Respondes según tu situación real. Al final recibes tu Plan de Continuidad de Vida completo.</p></div>
+<p class="porque"><span>Por qué</span> Lo que te interesa saber es qué pasaría con tus ingresos si cae la demanda de tu trabajo, más allá de lo que ocurra con el empleo en el mundo.</p>
+</article>
+<article class="passo">
+<header><span class="n">4</span><h3>Revisas tu plan cada tres meses</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Sigues cuatro señales: las vacantes para quienes empiezan en tu sector, cuántas personas contratan las empresas nuevas, cuántas horas lleva corregir el trabajo de la IA y cuánto cobran quienes ya automatizaron su trabajo.</p></div>
+<p class="porque"><span>Por qué</span> La tecnología cambia en cuestión de semanas. Si no revisas tu plan, quedará desactualizado antes de que salga el próximo informe del Foro.</p>
+</article>
+</div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+<p class="kicker">Los 6 puntos ciegos</p>
+<h2>Seis cosas que la proyección de +89 millones pasa por alto</h2>
+<p class="sub">La tesis, en una frase: les preguntamos a las empresas del pasado cuántos empleos crearán en el futuro. Mientras tanto, las empresas del futuro se están creando hoy para depender cada vez menos de sus empleados. Las cifras marcadas como simulación son de INEMA.</p>
+<div class="jeitos-l">
+
+<article class="jeito-l">
+<div class="scan" data-cena="5"><div class="ctl"><span>Lo que nadie preveía</span><button data-btn="" type="button">Pausar</button></div>
+<div class="cn-linha">
+<div class="cn-ano" data-at="1"><b>2010</b><span>plataformas e influencers</span></div>
+<div class="cn-ano" data-at="2"><b>2020</b><span>ChatGPT e IA generativa</span></div>
+<div class="cn-ano" data-at="3"><b>2023</b><span>agentes que crean sistemas completos</span></div>
+<div class="cn-ano futuro" data-at="4"><b>2026</b><span>¿empresas autónomas y humanoides?</span></div>
+</div>
+<p class="cn-nota" data-at="5">Quienes respondían cada año no veían lo que venía al siguiente.</p>
+</div>
+<div class="jl-txt">
+<p class="num">Punto ciego 1</p>
+<h3>La pregunta va dirigida a las empresas que ya existen</h3>
+<p class="bom">Quien dirige una empresa hace planes con los sistemas, los equipos y los clientes que ya tiene.</p>
+<p>En 2020, nadie que dirigiera una empresa habría sabido cuántas contrataciones dejaría de hacer por ChatGPT, Claude Code o los agentes autónomos. Hoy es igual de difícil, y aún más cuando se trata de empresas que todavía no existen.</p>
+<p class="analogia">Como en el día a día: preguntarle en 2005 a un negocio de alquiler de videos cuántos empleados tendría en 2012.</p>
+<ul class="chips"><li>hecho: el Foro consultó a empleadores</li><li>señal: lo que hacen las empresas nuevas</li></ul>
+</div>
+</article>
+
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>El filtro de la encuesta</span><button data-btn="" type="button">Pausar</button></div>
+<div class="cn-filtro">
+<div class="cn-emp grande" data-at="1">🏢<b>500 personas</b><span>50 agentes</span></div>
+<div class="cn-porta" data-at="2">encuesta:<br/><b>500+ empleados</b></div>
+<div class="cn-emp pequena" data-at="3">🏠<b>5 personas</b><span>1.000 agentes</span></div>
+</div>
+<p class="cn-nota" data-at="4">La empresa grande cuenta. La pequeña queda fuera, aunque produzca mucho.</p>
+</div>
+<div class="jl-txt">
+<p class="num">Punto ciego 2</p>
+<h3>La empresa pequeña con IA queda fuera de la muestra</h3>
+<p class="bom">El Foro consultó a 1.568 empresas con 500 empleados o más.</p>
+<p>Una empresa de cinco personas y mil agentes puede producir mucho y nunca aparecer en una encuesta así. Tampoco conviene exagerar: las empresas encuestadas representan cerca del 20% del valor de las bolsas del mundo. Eso no significa que el 80% de la economía haya quedado fuera.</p>
+<p class="analogia">Como en el día a día: medir el tráfico de la ciudad contando solo los autobuses.</p>
+<ul class="chips"><li>hecho: mínimo de 500 empleados</li><li>simulación: 5 personas y 1.000 agentes</li></ul>
+</div>
+</article>
+
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Personas necesarias para producir lo mismo</span><button data-btn="" type="button">Pausar</button></div>
+<div class="cn-barras">
+<div class="cn-b" data-at="1"><span>Tradicional</span><i style="--w:100%"></i><b>500</b></div>
+<div class="cn-b" data-at="2"><span>Los agentes se encargan de los procesos (AL3)</span><i style="--w:20%"></i><b>100</b></div>
+<div class="cn-b" data-at="3"><span>Funciona sola (AL5)</span><i style="--w:2%"></i><b>10</b></div>
+</div>
+<p class="cn-nota" data-at="4">5º año: 490 puestos que nunca existieron. No hubo despidos.</p>
+</div>
+<div class="jl-txt">
+<p class="num">Punto ciego 3</p>
+<h3>El puesto que nunca se creará</h3>
+<p class="bom">Como no se registra como despido, queda fuera de las estadísticas.</p>
+<p>En la simulación de INEMA, tres empresas alcanzan la misma capacidad en cinco años. La tradicional llega con 500 personas, la que delega procesos a agentes con 100 y la que funciona sola con 10. Los primeros puestos en verse afectados son los de nivel inicial, a los que postula quien busca su primer empleo.</p>
+<p class="analogia">Como en el día a día: una tienda abre una sucursal con una caja de autoservicio. Nadie perdió su empleo. El puesto de cajero nunca se creó.</p>
+<ul class="chips"><li>simulación: 500 × 100 × 10</li><li>señal: puestos de nivel inicial</li></ul>
+</div>
+</article>
+
+<article class="jeito-l">
+<div class="scan" data-cena="5"><div class="ctl"><span>El efecto en cadena de la competencia</span><button data-btn="" type="button">Pausar</button></div>
+<ol class="cn-cadeia">
+<li data-at="1">Una empresa pequeña se automatiza desde el inicio</li>
+<li data-at="2">Baja el costo de operación</li>
+<li data-at="3">Baja el precio y gana clientes</li>
+<li data-at="4">La empresa tradicional pierde clientes</li>
+<li class="fim" data-at="5">Automatiza, reduce su margen o cierra</li>
+</ol>
+</div>
+<div class="jl-txt">
+<p class="num">Punto ciego 4</p>
+<h3>La competencia cambia los planes de quienes respondieron</h3>
+<p class="bom">"Pienso mantener al equipo" dura hasta que un competidor cobra menos.</p>
+<p>Quien hoy piensa usar la IA solo como asistente reconsidera esa decisión cuando un competidor logra que procesos completos funcionen solos. Ese efecto en cadena solo se mantiene si todavía hay ahorros después de sumar los costos de integración, corrección y supervisión. Una empresa que ofrece un servicio confiable y de mayor calidad aún puede cobrar más.</p>
+<p class="analogia">Como en el día a día: una panadería del barrio fue la primera en ofrecer entregas por una app. A los seis meses, todas lo hacían.</p>
+<ul class="chips"><li>opinión de Nei</li><li>señal: precios de las empresas que ya automatizaron</li></ul>
+</div>
+</article>
+
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Cinco años de evolución de las herramientas</span><button data-btn="" type="button">Pausar</button></div>
+<div class="cn-evo">
+<p data-at="1"><span>Agentes individuales</span><b>→</b><span>equipos de agentes</span></p>
+<p data-at="2"><span>Programación asistida</span><b>→</b><span>sistema creado desde cero por la IA</span></p>
+<p data-at="3"><span>Robots especializados</span><b>→</b><span>robots para varias tareas</span></p>
+<p data-at="4"><span>Automatización de tareas</span><b>→</b><span>automatización de empresas</span></p>
+</div>
+</div>
+<div class="jl-txt">
+<p class="num">Punto ciego 5</p>
+<h3>La tecnología avanza más rápido que la encuesta</h3>
+<p class="bom">En los cinco años que abarca la proyección aparecen varias generaciones de herramientas.</p>
+<p>Según la encuesta del propio Foro, los empleadores esperan que para 2032 el 38% de las funciones estén totalmente automatizadas (22% con supervisión regular y 16% con poca intervención humana). Eso es lo que esperan hoy, antes de que lleguen las próximas generaciones de agentes y robots.</p>
+<p class="analogia">Como en el día a día: planear un viaje con un mapa de papel mientras se construye una carretera nueva.</p>
+<ul class="chips"><li>hecho: automatización completa del 38% de las funciones</li><li>escenario, sin fecha garantizada</li></ul>
+</div>
+</article>
+
+<article class="jeito-l">
+<div class="scan" data-cena="6" data-ms="600"><div class="ctl"><span>Trabajadores necesarios</span><button data-btn="" type="button">Pausar</button></div>
+<div class="cn-col">
+<div data-at="1"><i style="--h:100%"></i><b>125</b><span>+20%</span></div>
+<div data-at="2"><i style="--h:80%"></i><b>100</b><span>+50%</span></div>
+<div data-at="3"><i style="--h:60%"></i><b>75</b><span>2×</span></div>
+<div data-at="4"><i style="--h:40%"></i><b>50</b><span>3×</span></div>
+<div data-at="5"><i style="--h:20%"></i><b>25</b><span>6×</span></div>
+<div data-at="6"><i style="--h:12%"></i><b>15</b><span>10×</span></div>
+</div>
+<p class="cn-nota">Cifras en millones. Base de 100 millones y producción al +50%.</p>
+</div>
+<div class="jl-txt">
+<p class="num">Punto ciego 6</p>
+<h3>La productividad puede crecer más que el consumo</h3>
+<p class="bom">Producir más no basta. Alguien tiene que comprar.</p>
+<p>La simulación parte de 100 millones de personas y supone que la producción crece 50% en cinco años. Si la productividad se duplica, hacen falta 75 millones de personas. Si se multiplica por diez, hacen falta 15 millones. Para mantener las mismas horas de trabajo con una productividad diez veces mayor, la producción tendría que crecer 900%. La atención y el dinero de quienes compran tienen un límite.</p>
+<p class="analogia">Como en el día a día: se pueden hacer mil videos al día, pero nadie ve mil videos al día.</p>
+<ul class="chips"><li>simulación con el cálculo a la vista</li><li>señal: pedidos × producción por persona</li></ul>
+</div>
+</article>
+
+</div>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th>Punto ciego</th><th>Lo que mide el Foro</th><th>Lo que queda fuera</th><th>Señal para seguir</th></tr></thead>
+<tbody>
+<tr><th>1. Empresas que ya existen</th><td>Planes de las empresas actuales</td><td>Tecnología que aún no llega</td><td>Lo que hacen las empresas nuevas</td></tr>
+<tr><th>2. Muestra</th><td>1.568 empresas, 500+ empleados</td><td>Empresa pequeña con muchos agentes</td><td>Ingresos por persona</td></tr>
+<tr><th>3. Puesto que nunca se creó</th><td>Despidos y contrataciones previstos</td><td>Empresas que crecen sin contratar</td><td>Puestos de nivel inicial</td></tr>
+<tr><th>4. Competencia</th><td>Intención de cada empresa</td><td>La reacción ante un competidor que cobra menos</td><td>Precios de las empresas que automatizaron</td></tr>
+<tr><th>5. Velocidad</th><td>Expectativas hasta 2032</td><td>Nuevas generaciones de agentes y robots</td><td>Horas de supervisión por entrega</td></tr>
+<tr><th>6. Consumo</th><td>Empleos por ocupación</td><td>Si la demanda crece al ritmo de la producción</td><td>Pedidos × producción por persona</td></tr>
+</tbody>
+</table>
+</div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+<p class="kicker">Preguntas importantes</p>
+<h2>Cuatro preguntas para cuando se acabe el empleo</h2>
+<div class="questao">
+<h3 class="q-tit"><span>1</span>¿Qué sentido tendrá la vida sin empleo?</h3>
+<p class="sub">La mayoría trabaja por obligación, para ganarse la vida. Quienes soñaron con una profesión y lograron ejercerla sentirán el cambio de otra manera.</p>
+<figure class="q-img"><img alt="Padre e hija armando juntos un mueble en un taller bien iluminado" loading="lazy" src="../assets/q-sentido.jpg"/></figure>
+<div class="duas">
+<div class="bloco">
+<h3>Para quienes trabajan por obligación</h3>
+<p>Tener ingresos garantizados y tiempo libre puede ser liberador. Puedes pasar tiempo con tu familia, cuidar tu salud o estudiar lo que quieras sin tener que hacer carrera. Es una opción válida. Ganarse la vida con un empleo es algo relativamente reciente en la historia.</p>
+</div>
+<div class="bloco">
+<h3>Para quienes hicieron carrera</h3>
+<p>Cuando una máquina hace lo que tardaste veinte años en aprender, puedes perder tus ingresos y también sentir que perdiste tu lugar en el mundo. Antes te preguntabas «¿Qué sé hacer?». Ahora te preguntas «¿Qué quiero construir y para quién?».</p>
+<p class="medido">Nei cree que el empleo puede desaparecer y que seguirá habiendo trabajo para quienes quieran construir algo que importe.</p>
+</div>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> piensa en la jubilación. Hay quienes disfrutan el tiempo libre y quienes se sienten perdidos cuando dejan de trabajar. Tener un proyecto propio suele marcar la diferencia.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>2</span>¿Quién tiene oportunidades en este nuevo mundo?</h3>
+<p class="sub">En una empresa que automatiza sus tareas habituales, las personas siguen fijando objetivos, decidiendo la estrategia, asumiendo la responsabilidad legal, cuidando las relaciones, administrando el dinero y resolviendo los imprevistos.</p>
+<figure class="q-img"><img alt="Emprendedora que dirige decenas de agentes de IA desde un panel de pantallas" loading="lazy" src="../assets/q-chance.jpg"/></figure>
+<div class="duas">
+<div class="bloco">
+<h3>Quién tiene oportunidades</h3>
+<ul class="lista sim">
+<li><div><strong>Quien dirige a los agentes en vez de competir con ellos</strong><span>crea, revisa y corrige un sistema que trabaja por su cuenta.</span></div></li>
+<li><div><strong>Quien tiene algo propio</strong><span>un pequeño negocio, un producto o un canal. Quien solo cobra por hora se queda con la parte más pequeña.</span></div></li>
+<li><div><strong>Quien resuelve los imprevistos y responde por el resultado</strong><span>inspira confianza, atiende casos difíciles, firma y negocia.</span></div></li>
+<li><div><strong>Quien tiene más de una fuente de ingresos y cuida a otras personas</strong><span>por ejemplo, en la salud, la educación o la comunidad.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Qué no te asegura un lugar</h3>
+<ul class="lista">
+<li><div><strong>«Aprender a usar la IA»</strong><span>se vuelve tan básico como saber usar el correo electrónico.</span></div></li>
+<li><div><strong>Depender de un solo empleador, cliente o plataforma</strong><span>es el mayor riesgo que identifica el Plan de Continuidad de Vida.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> en una obra con excavadora, tienen un lugar quienes operan la máquina, sus dueños y quienes firman el proyecto.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>3</span>¿La renta básica universal resuelve el problema?</h3>
+<p class="sub">Si para producir hace falta cada vez menos gente, el dinero de quienes compran tiene que venir de otra parte. Por eso la renta básica volvió al centro del debate.</p>
+<figure class="q-img"><img alt="Manos de varias personas sobre una tarjeta bancaria, con robots industriales al fondo" loading="lazy" src="../assets/q-renda.jpg"/></figure>
+<div class="duas">
+<div class="bloco">
+<h3>Lo que ya se sabe</h3>
+<p>Elon Musk dice que, en 10 a 20 años, trabajar será opcional (Fortune, enero de 2026). En el experimento de OpenResearch de 2024, los participantes recibieron mil dólares al mes durante tres años. Según NPR, quienes recibieron el dinero siguieron trabajando, aunque un poco menos.</p>
+</div>
+<div class="bloco">
+<h3>Lo que nadie sabe</h3>
+<p>Quién paga, cuánto y cuándo. La renta básica sigue en debate y a prueba. Por eso el plan tiene que funcionar por su cuenta.</p>
+<p class="medido">Si los sistemas quedan en manos de unos pocos, ¿de dónde saldrán los ingresos de los consumidores?</p>
+</div>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> el seguro de desempleo te ayuda a sostenerte unos meses. Nadie organiza toda su vida contando con ese dinero.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>4</span>¿Qué dicen quienes desarrollan la IA?</h3>
+<p class="sub">Tienen opiniones distintas y algunas personas cambiaron de parecer en 2026. Unas esperan un impacto fuerte y rápido. Otras creen que la IA reemplazará algunas tareas dentro de cada empleo y que el cambio será lento.</p>
+<figure class="q-img"><img alt="Micrófono iluminado por un reflector en el escenario de una conferencia de tecnología" loading="lazy" src="../assets/q-vozes.jpg"/></figure>
+<div class="duas">
+<div class="bloco">
+<h3>Esperan un impacto fuerte</h3>
+<ul class="lista sim">
+<li><div><strong>Mustafa Suleyman, Microsoft (febrero de 2026)</strong><span>la IA igualará el desempeño humano en la mayoría de las tareas de oficina en 12 a 18 meses.</span></div></li>
+<li><div><strong>Yoshua Bengio, investigador (diciembre de 2025)</strong><span>«es solo cuestión de tiempo» para que la IA elimine todos los empleos.</span></div></li>
+<li><div><strong>Erik Brynjolfsson, Stanford (agosto de 2026)</strong><span>entre los jóvenes de 22 a 25 años, el empleo en los puestos expuestos a la IA fue ~19% menor de lo esperado.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Esperan un cambio más lento</h3>
+<ul class="lista">
+<li><div><strong>Jensen Huang, Nvidia (julio de 2026)</strong><span>la IA elimina tareas, no empleos.</span></div></li>
+<li><div><strong>Andrew Ng (enero de 2026)</strong><span>hasta ahora se ha exagerado la pérdida de empleos.</span></div></li>
+<li><div><strong>Dario Amodei y Sam Altman (mayo de 2026)</strong><span>moderaron su advertencia de 2025. Esperan que el trabajo se transforme más de lo que desaparezca.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> cuando los ingenieros discuten en qué fecha estará listo un puente, todos dan por hecho que se terminará. En mi opinión, las diferencias giran sobre todo en torno a la magnitud del cambio y a cuándo llegará. La lista completa, con los enlaces, está en la investigación del kit.</p>
+</div>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+<p class="kicker">Antes de empezar</p>
+<h2>Qué necesitas y qué no promete este análisis</h2>
+<p class="sub"><strong>Para leer, no necesitas nada.</strong> Para armar el plan, basta con una IA con la que puedas conversar.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Qué necesitas</h3>
+<ul class="lista sim">
+<li><div><strong>Una IA con la que puedas conversar.</strong><span>ChatGPT, Claude o Gemini. La versión gratuita sirve. Pega la instrucción y responde las preguntas.</span></div></li>
+<li><div><strong>Treinta minutos y datos de tu vida cotidiana.</strong><span>De dónde vienen tus ingresos y cómo es tu semana de trabajo.</span></div></li>
+<li><div><strong>Para usar el simulador, una computadora con Python.</strong><span>Python es un lenguaje de programación que funciona en casi cualquier computadora. Usar el simulador es opcional. Las tablas ya están en esta página.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Qué no promete el análisis</h3>
+<ul class="lista">
+<li><div><strong>Decir cuándo se acaba el empleo.</strong><span>Nadie sabe a qué ritmo ocurrirá el cambio. Estos escenarios sirven para poner a prueba tus planes.</span></div></li>
+<li><div><strong>Nuevos ingresos.</strong><span>El plan te ayuda a identificar riesgos y probar una segunda fuente de ingresos. No te garantiza que ganes dinero.</span></div></li>
+<li><div><strong>Demostrar que el Foro se equivoca.</strong><span>Es posible que se creen más empleos de los que se pierden. La idea es que ese saldo se midió donde el cambio tarda más en verse.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">En la práctica</p>
+<h2>Para empezar, pega esta instrucción en tu IA</h2>
+<ol class="tres">
+<li><p>Abre el chat de IA que uses: ChatGPT, Claude o Gemini.</p></li>
+<li><p>Pega la instrucción. La IA te hará una pregunta a la vez sobre tus ingresos y tu semana.</p></li>
+<li><p>Responde según tu situación real. Al final, guarda el plan y anota en tu calendario que lo revisarás en tres meses.</p></li>
+</ol>
+<div class="pedido">
+<div class="pedido-barra">
+<p>El texto es para la IA. Solo tienes que copiarlo.</p>
+<button class="btn" id="copiar" type="button">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button>
+</div>
+<pre id="pedidoTxt">Quiero armar mi Plan de Continuidad de Vida (PCV), del proyecto "O fim do emprego" de INEMA.CLUB (https://github.com/inematds/fim-emprego).
+
+Contexto: el Foro Económico Mundial prevé +89 millones de empleos para 2032. Consultó a 1.568 grandes empresas (500+ empleados) y el propio informe aclara que el resultado no se puede generalizar a todo el empleo mundial. Las empresas pequeñas que usan IA desde el inicio pueden crecer casi sin contratar personal.
+
+Hazme una pregunta a la vez y espera mi respuesta:
+1. ¿En qué trabajo hoy y de quién depende cada fuente de ingresos (empleador, cliente, plataforma)?
+2. Haz conmigo una lista de mis tareas de la semana y de las horas que dedico a cada una. Para cada tarea, indica qué nivel de IA puede alcanzar hoy: AL1 (yo hago la tarea), AL2 (la IA me ayuda), AL3 (delego el proceso), AL4 (la IA hace la tarea y yo reviso el resultado), AL5 (la tarea se hace sola). Di qué puede hacer YA un agente de IA, sin exagerar.
+3. ¿Qué cosas solo puedo hacer yo: tomar decisiones, mantener relaciones, asumir responsabilidades, resolver excepciones o cuidar a personas?
+4. Propón 3 ideas para una segunda fuente de ingresos propia que empiece en pequeño y pueda crecer con ayuda de la IA. Para cada idea, incluye una primera prueba de 30 días y una cifra que me permita saber si funcionó.
+5. Pregúntame qué proyecto haría si no necesitara el sueldo.
+
+Al final, entrégame el PCV completo. Incluye una tabla con mis fuentes de ingresos, el % de mi semana que dedico a tareas rutinarias que se pueden automatizar, lo que solo puedo hacer yo, la segunda fuente de ingresos con su prueba de 30 días, el proyecto que me importa y 4 indicadores para revisar cada 3 meses. No prometas ingresos ni inventes cifras. Si no sabes algo, di "no sé".</pre>
+</div>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<div class="cartoes3">
+<div class="bloco"><h3>¿Solo quieres entender el tema sin hacer el plan?</h3><p class="mut">Lee el <a href="https://github.com/inematds/fim-emprego/blob/main/ANALISE.md" target="_blank" rel="noopener">análisis completo de Nei, con sus fuentes</a> (en portugués).</p></div>
+<div class="bloco"><h3>¿Dónde lo descargo?</h3><p class="mut">No hay nada que instalar. Solo hay texto y un simulador pequeño. El repositorio está en <a href="https://github.com/inematds/fim-emprego" target="_blank" rel="noopener">github.com/inematds/fim-emprego</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos del simulador y las pruebas están en el <a href="https://github.com/inematds/fim-emprego/blob/main/README.es.md" target="_blank" rel="noopener">README</a>.</p></div>
+</div>
+</div></div></section>
+
+<!-- VIDEO: explicavideo fim-emprego -->
+
+
+
+<section id="prova"><div class="wrap">
+<p class="kicker">Medido</p>
+<h2>Verificado en el informe oficial y en las fuentes</h2>
+<div class="numeros">
+<div class="numero"><b>+89 millones</b><span>de empleos netos previstos por el Foro hasta 2032: se crearán 217 millones y se eliminarán 128 millones.</span></div>
+<div class="numero"><b>1.568</b><span>empresas de 55 economías respondieron. Todas tenían 500 empleados o más.</span></div>
+<div class="numero"><b>~48%</b><span>del empleo mundial sirve de base para la proyección. El informe indica que el resultado no debe aplicarse al resto.</span></div>
+<div class="numero"><b>19%</b><span>por debajo de lo esperado: el empleo de jóvenes de 22 a 25 años en los puestos más expuestos a la IA (Stanford, agosto de 2026).</span></div>
+</div>
+<p class="sub" style="font-size:.93rem">Fuentes: Foro Económico Mundial, Future of Jobs Report 2027 (diciembre de 2026), capítulo 2 y anexo metodológico; Stanford Digital Economy Lab. Los enlaces que respaldan cada afirmación están en la <a href="https://github.com/inematds/fim-emprego/blob/main/pesquisa/vozes-da-ia.md" target="_blank" rel="noopener">investigación del kit</a> (en portugués).</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Preguntas</p>
+<h2>Preguntas antes de empezar</h2>
+<div class="faq">
+<details><summary>¿Entonces el Foro mintió?</summary><p>No. El informe es serio y explica sus propios límites. La idea es que refleja la opinión de las grandes empresas que ya existen. Es probable que el cambio se vea primero en las que todavía están por nacer.</p></details>
+<details><summary>¿Son reales las cifras de pasar de 100 a 11 personas?</summary><p>Son cifras de una simulación de INEMA para poner a prueba los planes. Solo se cumplen si la empresa mantiene el volumen de trabajo, la calidad y los plazos al incluir la supervisión, las correcciones y el mantenimiento de los agentes. El simulador muestra el cálculo.</p></details>
+<details><summary>¿Cuesta algo?</summary><p>No. El análisis, la plantilla del plan y el simulador son de acceso libre y gratuito. Puedes usar la IA para armar el plan desde tu propia cuenta, incluso con la versión gratis.</p></details>
+<details><summary>¿La IA va a guardar mis datos?</summary><p>Depende de la IA que uses. Si prefieres reservarte las cifras exactas, usa estimaciones como "cerca de la mitad de mis ingresos".</p></details>
+<details><summary>¿Qué significan AL1 a AL5?</summary><p>Son los niveles de la escala de autonomía de INEMA. En AL1 haces el trabajo. En AL2 la IA te ayuda. En AL3 delegas procesos. En AL4 la IA hace el trabajo y tú lo revisas y apruebas. En AL5 las tareas de rutina se hacen solas y las personas fijan objetivos y resuelven las excepciones.</p></details>
+<details><summary>¿Y los robots humanoides?</summary><p>El Foro prevé que la robótica creará 10 millones de empleos y eliminará 9 millones de aquí a 2032. En una simulación de INEMA, un humanoide que trabaje 400 horas al mes costaría R$ 8,75 por hora, frente a los R$ 27,27 por hora de una persona. Si trabaja solo 100 horas, sale más caro que una persona.</p></details>
+</div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+<h2>Si mañana la demanda de tu trabajo se redujera a la mitad, ¿de dónde vendrían tus ingresos?</h2>
+<p>El análisis y el Plan de Continuidad de Vida de Fim do Emprego están gratis en inema.club, directamente en internet.</p>
+<div class="cta"><a class="btn" href="#comecar">Copiar la instrucción y empezar</a></div>
+<p class="tresv"><a href="https://github.com/inematds/fim-emprego/blob/main/ANALISE.md" target="_blank" rel="noopener">El análisis completo</a> · <a href="https://github.com/inematds/fim-emprego/blob/main/PCV.md" target="_blank" rel="noopener">El modelo del PCV</a> · <a href="https://github.com/inematds/fim-emprego" target="_blank" rel="noopener">El kit en GitHub</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Pie de página">
+    <span>Fin del empleo · kit de INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/fim-emprego" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
+<script>
+var T={"temaClaro": "Tema claro", "temaEscuro": "Tema oscuro", "copiado": "Copiado", "avisoCopiado": "Instrucción copiada.", "selecione": "Selecciona el texto y copia", "pausar": "Pausar", "repetir": "Repetir"};
+(function(){
+  var K='fim-emprego-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>
