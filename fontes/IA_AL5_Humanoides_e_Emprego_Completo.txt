@@ -1,0 +1,437 @@
+INEMA TECH     /   TRABALHO E TECNOLOGIA                                               15 DEZ 2026
+
+
+
+IA, AL5 e o futuro do emprego
+01 O Fórum Econômico Mundial já considera o AL5?
+
+Sim. A pesquisa do Fórum perguntou aos empregadores como pretendem usar IA e agentes até
+2032. A escala inclui desde o uso limitado até a automação de ponta a ponta com pouca
+intervenção humana. A questão em aberto é quantas empresas conseguirão operar com poucas
+pessoas orientando o trabalho. [3]
+
+Como os modelos do Fórum se comparam aos da INEMA
+ INEMA        Modelo operacional do Fórum                         Participação humana
+
+ AL1          Uso limitado de IA                                  Executa o trabalho
+
+ AL2          Assistência em tarefas                              Conduz a execução
+
+ AL3          Automação de fluxos de trabalho                     Supervisiona processos
+
+ AL4          Automação completa com supervisão regular           Valida resultados
+
+ AL5          Automação completa com intervenção limitada         Orienta e define objetivos
+
+
+A correspondência é aproximada. Na INEMA, o AL5 exige que a rotina seja concluída sem
+intervenção humana operacional. O nível mais alto do Fórum ainda admite intervenções limitadas.
+
+Expectativas para 2032
+ Modelo previsto para 2032                          Equivalência INEMA                 Funções
+
+ IA auxilia em tarefas ou fluxos de trabalho        AL2 e AL3                          40%
+
+ Automação com supervisão humana regular            AL4                                22%
+
+ Automação com pouca intervenção humana             Próximo de AL5                     16%
+
+ Demais respostas, por diferença                    Sem equivalência única             22%
+
+
+Somadas, as duas faixas de maior autonomia representam 38% das funções avaliadas. Esse
+percentual descreve como o trabalho poderá ser organizado. Ele não mede a parcela de empregos
+que desaparecerá.
+
+O que pode mudar essa projeção?
+Uma organização que hoje prevê apenas assistência em tarefas pode rever seus planos se um
+concorrente operar processos inteiros em AL5. Para entender o risco, é preciso olhar tanto para a
+capacidade técnica dos agentes quanto para o ritmo de adoção pelas empresas.
+
+
+
+
+ANÁLISE DE CENÁRIOS      /   IA, AL5 E HUMANOIDES                                              01 / 08
+INEMA TECH       /   TRABALHO E TECNOLOGIA                                               15 DEZ 2026
+
+
+
+O alcance das projeções
+02 O que os empregadores conseguem antecipar?
+
+O Future of Jobs Report 2027 reúne expectativas de executivos de grandes empresas. A pesquisa,
+realizada em 2026, cobre diferentes setores e regiões. [1–2]
+
+ Alcance da pesquisa                                          Representação
+
+ Grandes empregadores                                         Mais de 1.500
+
+ Trabalhadores representados                                  Mais de 24 milhões
+
+ Economias                                                    55
+
+ Setores econômicos                                           28
+
+ Capitalização mundial das bolsas                             Cerca de 20%
+
+
+O saldo mundial previsto até 2032
+ Abrangência                                     Criação             Eliminação       Saldo
+
+ Todas as tendências                             217 milhões         128 milhões      +89 milhões
+
+ Inteligência artificial                         19 milhões          18 milhões       +1 milhão
+
+ Automação física, robótica e sensores           10 milhões          9 milhões        +1 milhão
+
+
+Valores arredondados. As duas linhas tecnológicas fazem parte do conjunto de tendências. O saldo mundial
+também reflete mudanças demográficas, econômicas e energéticas. [1–2]
+
+Uma limitação da pesquisa
+Imagine perguntar em 2020 a um empresário quantas contratações ele deixaria de fazer até 2026
+por causa de ferramentas como ChatGPT, Claude Code, Codex e agentes autônomos. Mesmo
+conhecendo bem a empresa, ele teria dificuldade para prever quais tarefas essas ferramentas
+conseguiriam executar.
+
+Hoje, a mesma dificuldade vale para empresas que ainda nem existem. Uma nova concorrente
+pode começar com uma equipe pequena e uma operação autônoma, enquanto uma empresa
+estabelecida precisa adaptar sistemas, contratos e rotinas.
+
+Como interpretar os 89 milhões de postos adicionais
+O saldo global positivo é compatível com perdas concentradas em escritórios ou profissões
+específicas. Quem perde uma vaga administrativa pode não ter acesso à formação exigida para
+ocupar uma nova vaga em outro setor.
+
+
+
+
+ANÁLISE DE CENÁRIOS        /   IA, AL5 E HUMANOIDES                                               02 / 08
+INEMA TECH        /   TRABALHO E TECNOLOGIA                                                     15 DEZ 2026
+
+
+
+O escritório com poucos gestores
+03 Como uma empresa de 100 pessoas poderia mudar
+
+No AL1, a pessoa executa o trabalho. No AL2, recebe assistência. No AL3, delega processos. No
+AL4, valida o resultado. No AL5 da INEMA, a rotina segue sem intervenção humana. As pessoas
+definem objetivos e tratam exceções fora da rotina.
+
+Simulação com o mesmo volume de produção
+ Departamento                            Tradicional              AL3              AL4            AL5
+
+ Atendimento                             20                       10               4              1
+
+ Financeiro                              10                       6                3              1
+
+ Marketing                               15                       7                3              1
+
+ Vendas                                  15                       10               5              2
+
+ Programação                             15                       7                3              1
+
+ Recursos humanos                        8                        5                2              1
+
+ Administrativo                          12                       6                2              1
+
+ Direção                                 5                        5                4              3
+
+ Total de pessoas                        100                      56               26             11
+
+ Redução frente à base                   —                        44%              74%            89%
+
+
+Exemplo hipotético. A redução de 89% depende de manter volume, qualidade e prazo com 11 pessoas. O
+Fórum não estimou essa redução.
+
+O que permanece sob responsabilidade humana?
+ Responsabilidade                            Exemplo de decisão
+
+ Definir objetivos                           Escolher mercados, prazos e metas de qualidade.
+
+ Tomar decisões estratégicas                 Decidir se a empresa deve lançar um produto.
+
+ Assumir responsabilidades legais            Autorizar compromissos e responder pelos resultados.
+
+ Estabelecer relacionamentos                 Negociar com clientes, parceiros e fornecedores.
+
+ Administrar capital                         Decidir onde investir e quais riscos aceitar.
+
+ Resolver exceções                           Intervir quando uma situação excede os limites do sistema.
+
+
+Antes de projetar uma redução de equipe, meça as horas humanas por entrega aprovada. Inclua
+supervisão, correções, falhas e manutenção dos agentes. Se esses custos crescerem com o
+volume, poucas pessoas poderão ter dificuldade para atender toda a operação.
+
+
+ANÁLISE DE CENÁRIOS        /   IA, AL5 E HUMANOIDES                                                     03 / 08
+INEMA TECH    /   TRABALHO E TECNOLOGIA                                             15 DEZ 2026
+
+
+
+Como funcionaria a operação AL5
+03 Diagrama de execução, auditoria e retorno à direção
+
+Na arquitetura da INEMA, a direção define a missão. O orquestrador distribui o trabalho entre
+agentes de gestão, operação e auditoria. Filas, vigias e registros de execução permitem
+acompanhar o trabalho e identificar exceções.
+
+
+
+                                    Proprietário ou diretor
+
+
+
+
+                               Objetivos e decisões estratégicas
+
+
+
+
+                                      Orquestrador de IA
+
+
+
+
+      Agentes de gestão             Agentes operacionais             Agentes de auditoria
+
+
+
+
+                                   Operação autônoma AL5
+
+
+
+
+                                   Resultados e indicadores
+
+
+
+      SIM                                                                          NÃO
+                                      Exceção relevante?
+
+
+
+
+Dois caminhos para o próximo ciclo
+Se houver uma exceção relevante, o responsável reavalia os objetivos ou autoriza uma medida fora
+da rotina. Se tudo estiver dentro dos limites, o orquestrador inicia o próximo ciclo sem aguardar
+aprovação.
+
+
+
+
+ANÁLISE DE CENÁRIOS    /   IA, AL5 E HUMANOIDES                                             04 / 08
+INEMA TECH       /   TRABALHO E TECNOLOGIA                                                 15 DEZ 2026
+
+
+
+Humanoides e trabalho físico
+04 Por que as empresas adotariam robôs?
+
+Até 2032, os empregadores projetam 10 milhões de postos criados e 9 milhões eliminados pela
+automação física, robótica e sensores. Esse saldo de 1 milhão não isola um cenário com milhões
+de humanoides baratos capazes de exercer várias profissões. A destreza das mãos ainda limita
+algumas aplicações. [2, 5]
+
+ Fator                                O que muda na decisão da empresa
+
+ Escassez de mão de obra              Vagas abertas por meses podem limitar a produção.
+
+ Trabalho pesado ou repetitivo        Salário, jornada e condições afetam a atração de candidatos.
+
+ Falta de qualificação                Formar pessoas exige tempo e investimento.
+
+ Envelhecimento da população          Algumas regiões têm menos pessoas em idade de trabalhar.
+
+ Regras governamentais                As regras afetam o custo de contratar e de operar robôs.
+
+
+Um robô que assume um turno sem candidatos permite ampliar a produção sem demissões. Se o
+turno já tinha uma equipe, a mesma máquina pode substituir trabalhadores. A disposição para
+aceitar tarefas pesadas também depende do salário e das condições oferecidas.
+
+05 Regras governamentais e custo da contratação
+Encargos e restrições de contratação podem favorecer a automação. Exigências de segurança,
+seguro, tributação e supervisão de robôs podem mudar a conta na direção oposta.
+
+ Custo mensal hipotético                        Trabalhador                   Humanoide
+
+ Salário                                        R$ 3.000                      —
+
+ Encargos e benefícios                          R$ 1.800                      —
+
+ Amortização do equipamento                     —                             R$ 2.000
+
+ Energia                                        —                             R$ 300
+
+ Manutenção                                     —                             R$ 700
+
+ Software e IA                                  —                             R$ 500
+
+ Total mensal                                   R$ 4.800                      R$ 3.500
+
+ Horas produtivas                               176 h                         400 h
+
+ Custo por hora                                 R$ 27,27                      R$ 8,75
+
+
+Com produtividade e qualidade iguais por hora, a diferença seria de 68%. Se o robô entregasse
+apenas 100 horas úteis, o custo subiria para R$ 35 por hora, acima do custo humano. Os valores
+são ilustrativos e excluem integração, seguro e outros custos.
+
+
+ANÁLISE DE CENÁRIOS       /   IA, AL5 E HUMANOIDES                                                   05 / 08
+INEMA TECH    /   TRABALHO E TECNOLOGIA                                                15 DEZ 2026
+
+
+
+O efeito combinado da automação
+06 Como a pressão competitiva pode acelerar a adoção
+
+Quando uma empresa reduz o custo por unidade, pode baixar preços ou reinvestir a economia. Se
+os concorrentes precisarem acompanhar essa mudança, a própria competição poderá acelerar
+novos investimentos em automação.
+
+
+
+
+       IA cognitiva                Agentes AL5              Robôs humanoides
+
+
+
+
+                                Empresas autônomas
+
+
+
+
+     Escassez de trabalhadores
+
+
+
+                                                    Aceleração da automação
+         Custos trabalhistas
+
+
+
+        Falta de qualificação
+
+
+
+    Trabalhos pouco procurados
+
+
+
+
+                            Menos horas humanas por unidade produzida
+
+
+
+
+                                         Redução dos custos
+
+
+                                                                                     Retorno
+                                         Pressão competitiva
+
+
+
+A simulação do escritório só cria vantagem competitiva se a economia se mantiver depois de incluir
+manutenção, auditoria, retrabalho e falhas.
+
+
+
+
+ANÁLISE DE CENÁRIOS     /   IA, AL5 E HUMANOIDES                                               06 / 08
+INEMA TECH     /   TRABALHO E TECNOLOGIA                                                  15 DEZ 2026
+
+
+
+Cenários para a próxima década
+07 O Fórum também considera a substituição em grande escala
+
+Em Four Futures for Jobs in the New Economy, o Fórum analisa quatro futuros. Em um deles,
+pessoas coordenam grupos de máquinas. Em outro, a automação supera a capacidade de
+requalificação e a falta de profissionais leva empresas a delegar decisões a agentes com pouca ou
+nenhuma supervisão. [4]
+
+08 Quatro cenários da INEMA
+ Cenário             Autonomia e robótica                           Possível efeito
+
+ Conservador         AL2 e AL3, robôs especializados                Expansão do emprego
+
+ Moderado            AL3 e AL4, automação industrial                Mudança de funções
+
+ Acelerado           AL4 e AL5, humanoides em escala                Queda em ocupações expostas
+
+ Disruptivo          AL5 amplo, robôs generalistas baratos          Desemprego estrutural elevado
+
+
+A projeção central do Fórum parece mais próxima dos dois primeiros cenários. Os demais servem para
+testar planos de continuidade diante de uma adoção mais rápida.
+
+09 A demanda acompanhará a produtividade?
+ Produtividade por hora          2 vezes      5 vezes        10 vezes       20 vezes      100 vezes
+
+ Aumento da produção             100%         400%           900%           1.900%        9.900%
+
+
+Para manter as mesmas horas de trabalho, a produção precisa crescer na proporção da
+produtividade. Se cada pessoa produzir dez vezes mais, a produção terá de aumentar 900% para
+manter o emprego com jornadas constantes.
+
+É possível produzir mil vídeos por dia, mas a atenção do público tem limite. Milhões de sistemas
+precisam de clientes e uma oferta maior de produtos exige consumidores com poder de compra.
+
+
+
+
+ANÁLISE DE CENÁRIOS     /   IA, AL5 E HUMANOIDES                                                    07 / 08
+INEMA TECH     /   TRABALHO E TECNOLOGIA                                                   15 DEZ 2026
+
+
+
+Três ondas de transformação
+10 Conclusão e Plano de Continuidade da Vida
+
+O AL5 digital automatiza rotinas intelectuais. O AL5 físico estende essa autonomia ao trabalho
+manual. No AL5 empresarial, poucas pessoas podem dirigir a organização inteira. A velocidade e a
+abrangência dessas mudanças permanecem incertas.
+
+Se a propriedade dos sistemas ficar concentrada, de onde virá a renda dos consumidores? Para o
+Plano de Continuidade da Vida (PCV), vale avaliar como sustentar a renda se a demanda pela
+atividade atual cair.
+
+Como acompanhar a mudança
+ Onda                            Indicador para acompanhar
+
+ AL5 digital                     Horas de supervisão e correção por entrega aprovada.
+
+ AL5 físico                      Custo por unidade, horas úteis e paradas de manutenção.
+
+ AL5 empresarial                 Receita por pessoa e decisões que ainda exigem aprovação.
+
+
+Para o negócio, compare o crescimento da demanda com o ganho de produtividade. Se a produção
+por pessoa dobrar e os pedidos crescerem apenas 20%, a mesma equipe terá capacidade ociosa.
+A direção poderá buscar novos mercados, reduzir jornadas ou rever contratações.
+
+Para a renda pessoal, identifique quais atividades dependem de um único empregador, cliente ou
+plataforma. Considere como uma mudança na demanda afetaria cada fonte de renda e quais
+competências poderiam ser aproveitadas em outra atividade.
+
+Fontes do Fórum Econômico Mundial / links clicáveis
+1 Future of Jobs Report 2027 — abrangência e metodologia
+2 Future of Jobs Report 2027 — relatório completo, projeções de emprego
+3 Estratégias de força de trabalho — tabela 5.2 e figura 5.11
+4 Four Futures for Jobs in the New Economy — AI and Talent in 2030
+5 Destreza manual e limites da automação — junho de 2026
+
+
+
+
+ANÁLISE DE CENÁRIOS      /   IA, AL5 E HUMANOIDES                                                08 / 08
+

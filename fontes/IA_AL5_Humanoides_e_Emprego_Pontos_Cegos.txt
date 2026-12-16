@@ -1,0 +1,359 @@
+INEMA TECH     /   TRABALHO E TECNOLOGIA                                                  15 DEZ 2026
+
+
+
+O que a previsão de emprego pode perder
+01 Quem entra na pesquisa do Fórum Econômico Mundial?
+
+O Fórum estima um saldo de 89 milhões de empregos adicionais até 2032. Para avaliar essa projeção,
+vale perguntar quem respondeu à pesquisa e como o mercado pode mudar se pequenas empresas
+passarem a operar com agentes autônomos. [1–2]
+
+O alcance do Future of Jobs Report 2027
+ Indicador                                                           Valor
+ Empresas que responderam                                            1.568
+ Porte mínimo definido para a seleção                                500 funcionários
+ Trabalhadores representados diretamente                             Mais de 24 milhões
+ Base de empregos após os ajustes metodológicos                      3,01 bilhões
+ Empregos em ocupações com projeção suficiente                       1,48 bilhão
+ Empregos sem dados suficientes para projetar o saldo                1,53 bilhão
+ Parcela da base coberta pelas projeções por ocupação                49,2%
+
+O Fórum aplicou as taxas de crescimento esperadas pelos empregadores às estimativas de emprego
+por ocupação. A metodologia privilegia o emprego formal. Os 49,2% medem a cobertura da base
+ajustada por ocupação. Esse percentual não informa quantas empresas pequenas foram
+representadas. [1]
+
+As empresas pesquisadas representam cerca de 20% da capitalização mundial das bolsas. Esse
+indicador mede o valor de mercado de empresas listadas. Ele não permite concluir que 80% do PIB
+mundial tenha ficado de fora. [2]
+
+02 Seis riscos de subestimação
+ Possível limitação                                                Risco na análise INEMA
+ Velocidade da evolução tecnológica                                Muito alto
+ Pequenas empresas fora da amostra-alvo                            Muito alto
+ Surgimento de empresas que já nascem com IA                       Muito alto
+ Velocidade da robotização física                                  Alto
+ Pressão competitiva pela automação                                Muito alto
+ Limites à expansão do consumo                                     Alto
+
+Avaliação qualitativa da INEMA. Os graus de risco expressam julgamento sobre a projeção e não
+representam probabilidades calculadas pelo Fórum.
+
+
+
+
+ANÁLISE DE CENÁRIOS     /   IA, AL5 E HUMANOIDES                                                01 / 07
+INEMA TECH      /   TRABALHO E TECNOLOGIA                                                   15 DEZ 2026
+
+
+
+Quem pode mudar o mercado?
+03 O limite do planejamento dos empresários atuais
+
+Uma empresa estabelecida tende a planejar a partir dos sistemas, das equipes e dos clientes que já
+possui. A história recente ajuda a entender o desafio de antecipar modelos de negócio que ainda estão
+surgindo.
+
+ Ano de referência           O que seria difícil antecipar
+ 1990                        Comércio eletrônico em escala mundial
+ 2000                        Smartphones e economia dos aplicativos
+ 2010                        Expansão das plataformas digitais e dos influenciadores
+ 2020                        ChatGPT e difusão da IA generativa
+ 2023                        Agentes autônomos desenvolvendo sistemas completos
+ 2026                        Hipótese futura de empresas AL5 e humanoides em larga escala
+
+Um empresário pode perguntar como usar IA para melhorar a operação atual. Quem está abrindo um
+negócio pode perguntar quais atividades exigirão contratação humana desde o primeiro dia. Essas
+perguntas levam a escolhas diferentes.
+
+04 Pequenas empresas que já nascem com IA
+O quadro compara duas estruturas hipotéticas. Na escala da INEMA, AL2 indica assistência em
+tarefas, AL3 permite delegar processos, AL4 mantém validação humana e AL5 executa a rotina sem
+intervenção operacional humana.
+
+ Característica                   Grande empresa tradicional             Pequena empresa com IA
+ Funcionários                     500                                    5
+ Agentes autônomos                50                                     500
+ Estrutura física                 Grande                                 Mínima
+ Sistemas legados                 Muitos                                 Poucos
+ Hierarquia                       Vários níveis                          Direta
+ Mudanças tecnológicas            Meses ou anos                          Dias ou semanas
+ Operação                         Departamental                          Integrada
+ Autonomia                        AL2 ou AL3                             AL4 ou AL5
+
+
+   Uma empresa com cinco funcionários e mil agentes autônomos ficaria fora
+   do público-alvo da pesquisa, mesmo que fosse altamente produtiva.
+
+
+Isso vale para operações com o perfil da INEMA. A quantidade de agentes, por si só, não comprova
+equivalência de produção, qualidade ou receita entre as duas empresas.
+
+
+ANÁLISE DE CENÁRIOS      /    IA, AL5 E HUMANOIDES                                                02 / 07
+INEMA TECH      /   TRABALHO E TECNOLOGIA                                             15 DEZ 2026
+
+
+
+O emprego que nunca será criado
+05 Como uma empresa pode crescer sem contratar na mesma proporção
+
+Imagine três empresas que alcançam a mesma capacidade produtiva a cada etapa. Uma contrata pelo
+modelo tradicional. As outras delegam processos a agentes em AL3 ou operam rotinas autônomas em
+AL5.
+
+ Pessoas empregadas                       Tradicional              AL3                 AL5
+ Primeiro ano                             10                       5                   1
+ Segundo ano                              50                       15                  3
+ Terceiro ano                             100                      25                  5
+ Quinto ano                               500                      100                 10
+
+
+Quinto ano / Equipes para a mesma produção
+Tradicional                                                                                  500
+
+AL3                                 100
+
+AL5                     10
+
+
+
+   A empresa AL5 passa de uma para dez pessoas. Ela cria nove postos e
+   chega ao quinto ano com 490 vagas a menos que a empresa tradicional.
+
+
+A diferença de 490 postos é uma comparação entre cenários. Ninguém precisou ser demitido. Para
+atribuir esse resultado à IA no mercado real, seria necessário estimar quantas contratações teriam
+ocorrido sem a automação e se o próprio negócio existiria sem ela.
+
+O que observar além das demissões
+Faturamento, produção e produtividade podem subir ao mesmo tempo que as contratações
+desaceleram. Uma queda nas vagas de entrada pode ser o primeiro sinal para quem procura o
+primeiro emprego.
+
+Uma forma de acompanhar a mudança é comparar empresas do mesmo setor e idade. Observe a
+produção por pessoa, as vagas abertas, as admissões e as horas gastas para supervisionar os
+agentes. Inclua também trabalho terceirizado e manutenção.
+
+Se a queda de custos viabilizar negócios que antes não existiam, novas empresas poderão compensar
+parte das contratações que deixaram de ocorrer nas empresas tradicionais.
+
+
+
+
+ANÁLISE DE CENÁRIOS      /   IA, AL5 E HUMANOIDES                                            03 / 07
+INEMA TECH    /   TRABALHO E TECNOLOGIA                                                15 DEZ 2026
+
+
+
+A pressão da concorrência
+06 Por que o mercado pode mudar os planos de contratação
+
+Um empresário que hoje pretende manter a equipe pode rever a decisão se concorrentes reduzirem
+custos e conquistarem clientes. O diagrama mostra um caminho possível, condicionado à qualidade
+das entregas e à resposta do mercado.
+
+
+
+
+                                   Pequena empresa nasce em AL5
+
+
+
+                                     Custo operacional reduzido
+
+
+
+                                      Preços mais competitivos
+
+
+
+                                        Conquista de mercado
+
+
+
+                                Empresas tradicionais perdem clientes
+
+
+
+                                            Como reagir?
+
+
+
+
+      Automatizar processos                Reduzir margens                 Encerrar atividades
+
+
+
+
+       Menor demanda por
+                                                   Maior pressão competitiva
+        trabalho humano
+
+
+
+
+Quando esse ciclo se sustenta?
+A pressão se intensifica se a economia persistir após os custos de integração, correção e supervisão.
+Empresas que oferecem confiança, atendimento especializado ou qualidade superior podem manter
+clientes mesmo cobrando mais.
+
+
+
+
+ANÁLISE DE CENÁRIOS     /   IA, AL5 E HUMANOIDES                                              04 / 07
+INEMA TECH      /   TRABALHO E TECNOLOGIA                                                  15 DEZ 2026
+
+
+
+Tecnologia, produtividade e demanda
+07 O ritmo de evolução pode ultrapassar o planejamento empresarial
+
+Durante os cinco anos de uma projeção, várias gerações de ferramentas podem chegar ao mercado.
+Estas transições descrevem um cenário de avanço acelerado, sem data garantida para sua realização.
+
+ Ponto de partida                          Possível evolução
+ Agentes individuais                       Equipes autônomas de agentes
+ Programação assistida                     Desenvolvimento integral autônomo
+ Supervisão humana                         Auditoria automatizada
+ Sistemas AL3                              Sistemas AL5
+ Robôs especializados                      Robôs generalistas
+ Automação de tarefas                      Automação de empresas
+ IA desenvolvida por humanos               IA apoiando a criação de novas gerações de IA
+
+Se a IA contribuir de forma sustentada para melhorar as gerações seguintes, poderá acelerar o
+desenvolvimento tecnológico. A adoção nas empresas ainda dependerá de custos, confiabilidade,
+infraestrutura e organização do trabalho.
+
+08 Quando a produção cresce e o emprego diminui
+A simulação parte de 100 milhões de trabalhadores, com jornadas constantes e crescimento
+acumulado de 50% na produção em cinco anos. A necessidade de pessoal varia conforme a
+produtividade média por hora.
+
+ Ganho de produtividade                Trabalhadores necessários                      Variação
+ 20%                                   125 milhões                                    +25%
+ 50%                                   100 milhões                                    0%
+ 100%                                  75 milhões                                     –25%
+ 200%                                  50 milhões                                     –50%
+ 500%                                  25 milhões                                     –75%
+ 900%                                  15 milhões                                     –85%
+
+
+   Se a produção cresce 50% e a produtividade dobra, a necessidade de
+   trabalho cai 25% com a mesma jornada.
+
+
+O cálculo divide 100 milhões por 1 mais a taxa de ganho de produtividade e multiplica por 1,5. Novas
+atividades, preços menores, jornadas mais curtas e demanda adicional podem alterar o resultado.
+
+
+
+
+ANÁLISE DE CENÁRIOS      /   IA, AL5 E HUMANOIDES                                                  05 / 07
+INEMA TECH     /   TRABALHO E TECNOLOGIA                                                    15 DEZ 2026
+
+
+
+Automação digital e física
+09 Agentes autônomos, humanoides e distribuição de renda
+
+
+                 Revolução cognitiva                                    Revolução física
+
+
+
+             Agentes autônomos AL5                                    Robôs e humanoides
+
+
+
+        Automação do trabalho intelectual                         Automação do trabalho físico
+
+
+
+         Escassez de                                                               Custos e regras
+                                       Empresa altamente autônoma
+        trabalhadores                                                              governamentais
+
+
+
+   Competição internacional                         Menor participação humana na produção
+
+
+
+                                                        Possível concentração de renda
+
+
+
+                                                        Desafio de sustentar o consumo
+
+
+Humanoides podem preencher vagas difíceis na agricultura, pecuária, frigoríficos, construção, limpeza
+industrial, mineração e logística. Turnos noturnos e tarefas pesadas, insalubres ou repetitivas podem
+acelerar a adoção. Se os custos caírem, robôs poderão disputar também funções já ocupadas.
+
+10 Onde cada grupo pode errar
+ Quem avalia                           Possível limitação
+ Fórum Econômico Mundial               Basear projeções nas grandes empresas existentes.
+ Grandes empresários                   Subestimar concorrentes com estruturas diferentes.
+ Pequenos empresários                  Desconhecer possibilidades de automação.
+ Governos                              Contar com empregos e arrecadação tradicionais.
+ Trabalhadores                         Supor que aprender a usar IA garantirá emprego.
+ Desenvolvedores de IA                 Superestimar a velocidade de adoção econômica.
+ Pesquisadores pessimistas             Subestimar novas demandas e atividades econômicas.
+
+
+
+
+ANÁLISE DE CENÁRIOS      /   IA, AL5 E HUMANOIDES                                                 06 / 07
+INEMA TECH     /   TRABALHO E TECNOLOGIA                                                   15 DEZ 2026
+
+
+
+Como interpretar os 89 milhões
+Conclusão / O saldo positivo é um cenário possível até 2032
+
+O crescimento mundial do emprego continua plausível. A projeção de 89 milhões de postos adicionais
+depende, porém, das expectativas das grandes empresas consultadas. Para planejar os próximos dez
+anos, vale considerar o que aconteceria se a adoção da IA fosse mais rápida do que elas esperam.
+
+Cinco fatores que podem mudar o resultado
+1. A IA pode superar o desempenho humano em um número crescente de atividades intelectuais.
+
+2. Sistemas AL5 podem concluir processos inteiros sem exigir execução humana na rotina.
+
+3. Humanoides podem assumir atividades físicas em setores com dificuldade de contratação e, mais
+tarde, em funções já ocupadas.
+
+4. Pequenas empresas autônomas podem pressionar grandes organizações a reduzir custos e rever
+contratações.
+
+5. A produtividade pode crescer mais rapidamente que a capacidade de consumo, reduzindo as horas
+de trabalho necessárias.
+
+
+   Estamos perguntando às empresas do passado quantos empregos elas
+   pretendem gerar no futuro, enquanto as empresas do futuro estão sendo
+   construídas hoje com o objetivo de depender cada vez menos de
+   empregados.
+
+
+Essa é a hipótese central da análise. Para testá-la, acompanhe quantas pessoas as empresas novas
+contratam ao crescer, quantas horas humanas cada entrega exige e se a demanda acompanha os
+ganhos de produtividade.
+
+Fontes oficiais do Fórum Econômico Mundial
+1 Anexo metodológico | Seleção das empresas e cobertura das ocupações
+
+2 Future of Jobs Report 2027 | Relatório e panorama mundial
+
+3 Estratégias de trabalho | Níveis de autonomia previstos até 2032
+
+Os links acima são clicáveis. As simulações, os graus de risco e os fluxogramas são interpretações da
+INEMA Tech.
+
+
+
+
+ANÁLISE DE CENÁRIOS      /   IA, AL5 E HUMANOIDES                                                  07 / 07
+

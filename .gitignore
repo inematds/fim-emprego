@@ -1,0 +1,5 @@
+fontes/wef/
+__pycache__/
+.pytest_cache/
+longrun/*/state*
+logs/
