@@ -16,7 +16,7 @@ A minha conclusão está no título. Abaixo explico por quê, separando três co
 | Inteligência artificial | 19 milhões | 18 milhões | **quase zero** |
 | Robótica e automação física | 10 milhões | 9 milhões | +1 milhão |
 
-- Quem respondeu: **1.568 empresas**, em geral com **500 ou mais funcionários**, de 55 economias e 28 setores, que somam mais de 24 milhões de empregados.
+- Quem respondeu: **1.568 empresas**, com **500 ou mais funcionários**, de 55 economias e 28 setores, que somam mais de 24 milhões de empregados.
 - A base: **1,48 bilhão de empregos formais**, cerca de **48% do emprego mundial** (estimativa da OIT).
 - O próprio relatório avisa: as conclusões **"não devem ser extrapoladas para o emprego mundial inteiro"**; valem como indicação para segmentos ligados a **grandes empresas formais**.
 - Na escala de autonomia que o Fórum perguntou, os empregadores esperam que **38% das funções** avaliadas estejam em automação completa até 2032 (22% com supervisão regular e 16% com pouca intervenção humana).

@@ -113,7 +113,7 @@ def mostra_forum() -> None:
         ["Robótica e automação física", f["robotica_criados_mi"], f["robotica_eliminados_mi"],
          saldo(f["robotica_criados_mi"], f["robotica_eliminados_mi"])],
     ]))
-    print(f"Quem respondeu: {f['empresas']} empresas, em geral com {f['porte_minimo']}+ funcionários, "
+    print(f"Quem respondeu: {f['empresas']} empresas, com {f["porte_minimo"]}+ funcionários, "
           f"{f['economias']} economias. Base: {f['empregos_cobertos_bi']} bilhão de empregos formais "
           f"(~{f['cobertura_emprego_mundial_pct']}% do emprego mundial).")
 

@@ -1,5 +1,7 @@
 # O fim do emprego: o Fórum Econômico Mundial está errado?
 
+[![O fim do emprego](guia/assets/banner.jpg)](https://inematds.github.io/fim-emprego/guia/)
+
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 📖 **Guia:** https://inematds.github.io/fim-emprego/guia/
