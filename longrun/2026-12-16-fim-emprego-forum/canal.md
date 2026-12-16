@@ -28,3 +28,8 @@ Formato: `- AAAA-MM-DD HH:MM · fato|aprendizado|glossário|armadilha · texto`
 
 ## 16/12/2026 — fotos de pessoas trocadas (pedido do Nei)
 - "Modelos" = as pessoas das fotos; "lista de pessoas" = os 10 retratos de 13/12 (`~/projetos/wifi/figuras-humanas`, regra V20). Refeitas: quem-escritorio, quem-profissao, quem-jovem, q-sentido, q-chance, com `ferramentas/gerar-foto.sh <nome> "<cena>" pessoa`.
+
+## 16/12/2026 ~13:20 — canais definidos pelo Nei
+- "todos os canais" = lives11, lives3, lives1, lives4 (+ inema.tds). Cada short vai aos 4 canais.
+- forum-passado e sentido-vida: no x3 de lives3/1/4 (itens 4779 a 4784). Os outros dois: passo 0 do CONTINUAR do Metricool.
+- Correção ao handoff: o "%" do contador vem do `unid`, não do `em` (que só marca a palavra). Fichas corrigidas e retomadas; avatar antigo do vaga-nunca-abre em `avatar-v1-61s/`.
