@@ -3,3 +3,6 @@ __pycache__/
 .pytest_cache/
 longrun/*/state*
 logs/
+
+# anotações de sessão: ficam só nesta máquina, o repositório é público (Nei, 22/12/2026)
+handoffs/
