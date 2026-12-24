@@ -35,6 +35,23 @@ O que é fato, o que é opinião e o que é simulação está separado na análi
 | `guia/` | Página em PT, EN e ES (GitHub Pages) |
 | `testes/` | Testes do simulador |
 
+## O que vem no kit
+
+Este kit serve para você ver onde a previsão de empregos do Fórum não enxerga e montar o seu plano de renda e de sentido antes que o seu trabalho mude. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Pedido para a IA montar o plano com você](PROMPT.md)**: orienta a IA a perguntar uma coisa por vez, sugerir 3 ideias de segunda renda e entregar o plano preenchido.
+- **[Modelo do Plano de Continuidade da Vida](PCV.md)**: traz 6 partes para preencher: rendas, rotina, o que só você faz, segunda fonte, projeto de sentido e sinais.
+- **[Análise completa](ANALISE.md)**: explica os 6 pontos cegos da previsão, quem tem chance e o sentido da vida, separando fato, opinião e simulação.
+- **[Simulador de empregos](simular.py)**: mostra os números do Fórum e simulações de equipe, produção e custo de robô; são hipóteses, não previsões.
+
+**O que vem junto**
+
+- **[Pesquisa com as vozes da IA](pesquisa/vozes-da-ia.md)**: reúne o que disseram 12 nomes ligados à IA e à economia, com link e aviso do que foi lido na fonte ou não.
+- **[Dois estudos da INEMA em PDF](fontes/)**: detalham os cenários de IA, robôs humanoides e emprego, e o que a previsão do Fórum pode deixar de fora.
+- **[Testes do simulador](testes/test_simular.py)**: conferem em 8 checagens se as contas do simulador batem com os números esperados.
+
 ---
 
 ## Instalação técnica

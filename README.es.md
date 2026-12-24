@@ -37,6 +37,23 @@ El análisis distingue entre hechos, opiniones y simulaciones.
 | `guia/` | Página en PT, EN y ES (GitHub Pages) |
 | `testes/` | Pruebas del simulador |
 
+## Qué incluye el kit
+
+Este kit te ayuda a identificar los puntos ciegos de la previsión de empleo del Foro Económico Mundial y a armar un plan para sostener tus ingresos y darle sentido a tu vida antes de que cambie tu trabajo. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Instrucción para que la IA arme tu plan contigo (en portugués)](PROMPT.md)**: guía a la IA para que te haga una pregunta a la vez, te sugiera 3 ideas para una segunda fuente de ingresos y te entregue el plan completo.
+- **[Plantilla del Plan de Continuidad de la Vida (en portugués)](PCV.md)**: incluye 6 secciones para llenar: ingresos, rutina, lo que solo puedes hacer tú, segunda fuente de ingresos, un proyecto que le dé sentido a tu vida y señales a las que prestar atención.
+- **[Análisis completo (en portugués)](ANALISE.md)**: explica los 6 puntos ciegos de la previsión, quién tiene oportunidades y qué le da sentido a la vida, y distingue entre hechos, opiniones y simulaciones.
+- **[Simulador de empleo](simular.py)**: muestra las cifras del Foro y permite simular el tamaño de los equipos, la producción y el costo de los robots. Las simulaciones sirven para explorar hipótesis, sin predecir el futuro.
+
+**Qué más incluye**
+
+- **[Investigación con voces del mundo de la IA (en portugués)](pesquisa/vozes-da-ia.md)**: reúne lo que dijeron 12 personas vinculadas con la IA y la economía, con un enlace para cada cita y una indicación de si se consultó la fuente original.
+- **[Dos estudios de INEMA en PDF](fontes/)**: detallan escenarios sobre la IA, los robots humanoides y el empleo, y muestran qué podría quedar fuera de la previsión del Foro.
+- **[Pruebas del simulador](testes/test_simular.py)**: verifican con 8 pruebas que los cálculos del simulador coincidan con las cifras esperadas.
+
 ---
 
 ## Instalación técnica

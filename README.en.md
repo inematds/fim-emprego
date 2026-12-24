@@ -37,6 +37,23 @@ The analysis distinguishes facts, opinions, and simulations.
 | `guia/` | The guide in PT, EN, and ES (GitHub Pages) |
 | `testes/` | Simulator tests |
 
+## What’s in the kit
+
+This kit helps you see what the World Economic Forum’s jobs forecast leaves out and make a plan for your income and what gives your life meaning before your work changes. Here’s what you get:
+
+**What’s in the kit**
+
+- **[Prompt for the AI to build your plan with you (in Portuguese)](PROMPT.md)**: guides the AI to ask one question at a time, suggest three ways to earn a second income, and give you a completed plan.
+- **[Life Continuity Plan template (in Portuguese)](PCV.md)**: gives you six sections to fill out covering your income sources, your routine, what only you can do, a second income source, a project that gives you a sense of purpose, and signs to track.
+- **[Full analysis (in Portuguese)](ANALISE.md)**: explains the forecast’s six blind spots, looks at who stands a chance and what gives life meaning, and clearly marks facts, opinions, and simulations.
+- **[Jobs simulator](simular.py)**: shows the Forum’s numbers and lets you explore scenarios for staffing, output, and robot costs based on hypothetical assumptions.
+
+**Also included**
+
+- **[Research on what people in AI and economics are saying (in Portuguese)](pesquisa/vozes-da-ia.md)**: brings together what 12 people in AI and economics have said, with a source link for each quote and a note indicating whether the original source was consulted.
+- **[Two INEMA studies in PDF format](fontes/)**: explore scenarios involving AI, humanoid robots, and jobs, along with what the Forum’s forecast may leave out.
+- **[Simulator tests](testes/test_simular.py)**: run eight checks to verify that the simulator’s calculations match the expected results.
+
 ---
 
 ## Technical Setup
