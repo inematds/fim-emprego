@@ -37,6 +37,13 @@ The analysis distinguishes facts, opinions, and simulations.
 | `guia/` | The guide in PT, EN, and ES (GitHub Pages) |
 | `testes/` | Simulator tests |
 
+## How much it costs
+
+The guide, the analysis, and the kit are free. To make the plan, you paste the prompt into an AI chatbot, and the free version will work. If you want a subscription, check the price on the official website. The kit doesn't charge for use, and you can fill in the plan by hand, without AI.
+
+- **🧠 AI:** It asks one question at a time, suggests 3 ideas for a second source of income, and gives you the completed plan. The conversation counts toward your plan's usage limit, free or paid.
+- **⚙️ Software, no AI:** The simulator rebuilds the tables on your computer, with Python, without AI and without internet. It's optional because the tables are already in the guide.
+
 ## What’s in the kit
 
 This kit helps you see what the World Economic Forum’s jobs forecast leaves out and make a plan for your income and what gives your life meaning before your work changes. Here’s what you get:

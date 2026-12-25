@@ -35,6 +35,13 @@ O que é fato, o que é opinião e o que é simulação está separado na análi
 | `guia/` | Página em PT, EN e ES (GitHub Pages) |
 | `testes/` | Testes do simulador |
 
+## Quanto custa
+
+O guia, a análise e o kit são gratuitos. Para montar o plano, você cola o pedido em uma IA de conversa, e a versão grátis já serve. Se quiser uma assinatura, confira o preço no site oficial. O kit não cobra por uso, e dá para preencher o plano à mão, sem IA.
+
+- **🧠 IA:** Faz uma pergunta por vez, sugere 3 ideias de segunda renda e entrega o plano preenchido. A conversa gasta o limite do seu plano, grátis ou pago.
+- **⚙️ Programa, sem IA:** O simulador refaz as tabelas no seu computador, com Python, sem IA e sem internet. É opcional: as tabelas já estão no guia.
+
 ## O que vem no kit
 
 Este kit serve para você ver onde a previsão de empregos do Fórum não enxerga e montar o seu plano de renda e de sentido antes que o seu trabalho mude. Para isso, você recebe:

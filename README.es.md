@@ -37,6 +37,13 @@ El análisis distingue entre hechos, opiniones y simulaciones.
 | `guia/` | Página en PT, EN y ES (GitHub Pages) |
 | `testes/` | Pruebas del simulador |
 
+## Cuánto cuesta
+
+La guía, el análisis y el kit son gratuitos. Para armar el plan, pegas la instrucción en una IA con la que puedas conversar, y la versión gratuita sirve. Si quieres una suscripción, consulta el precio en el sitio oficial. El kit no cobra por uso, y puedes completar el plan a mano, sin IA.
+
+- **🧠 IA:** Hace una pregunta a la vez, sugiere 3 ideas de segunda fuente de ingresos y entrega el plan completo. La conversación consume el límite de tu plan, gratuito o de pago.
+- **⚙️ Programa, sin IA:** El simulador recalcula las tablas en tu computadora, con Python, sin IA y sin internet. Es opcional: las tablas ya están en la guía.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a identificar los puntos ciegos de la previsión de empleo del Foro Económico Mundial y a armar un plan para sostener tus ingresos y darle sentido a tu vida antes de que cambie tu trabajo. Para eso, recibes lo siguiente:
